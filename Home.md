@@ -3,8 +3,8 @@ I want to share with you guys my git configuration so you can put it into your c
 
 
 [user]
-	name = jdomin98
-	email = jacobo.domingo@yahoo.es
+	name = <your username>
+	email = <your email>
 [color]
 	ui = true
 [core]
